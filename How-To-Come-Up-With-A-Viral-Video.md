@@ -1,0 +1,16 @@
+<p>Viral videos are all around the internet and one  major thing they do is draw attention to those involved and give them instant  recognition.</p>
+<p>A viral video can be good or bad for your  reputation depending on the kind of video that goes viral.</p>
+<p>For example, a conversation between an AOL  customer Vincent Ferrari and an agent who was trying to stop him from  cancelling his account with AOL. Vincent was actually recording the  conversation and later posted it online. The audio was then turned into a viral  video that led to the agent getting fired.</p>
+<p>Another example is this video on <a href="http://blacksmokemedia.com/1st-gen-cummins-lays-down-nastiest-sounding-burnout-ever/">Black smoke  media</a>. It has got over 344k views and I&rsquo;m certain it  brought some reputation to the makers.</p>
+<p>A lot of viral videos on the internet are  actually mistakes (that means they were not intended to happen), but you can  intentionally make yours go viral and if it does, good for you.</p>
+<p>So how can you come up with a video that will go  viral?</p>
+<p><strong>1) Do Something  Ridiculous</strong></p>
+<p>  Doing something you think is ridiculous in order  to make it go viral could be a hit or miss, so if you try the first time and it  doesn&rsquo;t work, then keep trying. With the proper strategy, you will get it  right.</p>
+<p><strong>2) Imitate Popular  People</strong></p>
+<p>  If you can do a good imitation of popular people,  you will certainly be making a name for yourself. Your videos will get watched  and shared by a whole lot of viewers. It may be hard to do a voice imitation of  someone unless you really practice very well, so, that is what you should be  doing- practicing to master the act.</p>
+<p>  Just go over to Google and type &lsquo;South African  comedian&rsquo;. Before you finish typing, Trevor Noah&rsquo;s name pops up. He is known  for his videos imitating a lot of people of different races and that has got  him really popular. He has created videos that have gotten up to 3 million  views.</p>
+<p><strong>3) Make a mistake  in a live interview.</strong></p>
+<p>  Do you know about the BBC World News interview with  political science professor Robert Kelly? He was being interviewed from home  and his children were behind him. While the interviewer asked him questions, he  was repeatedly distracted by them until his wife came in to take the kids out  of the room.<strong></strong></p>
+<p>  Though, this was not intentional neither was it  a terrible blunder but it was funny and it went viral. The video went viral  with over 40 million views on Facebook.</p>
+<p>  So imagine how good or bad it could get for you  if you made a mistake in a live interview.</p>
+<p>After you have created any of the kind of videos  I have suggested, share it on social communities online and see what happens.  If you did your video right (although your audience will be the judge of that),  expect to wake up the next day to see it all over the internet.</p>``
